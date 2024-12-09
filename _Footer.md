@@ -1,0 +1,1 @@
+monobank: https://send.monobank.ua/jar/6DHmpDk5wq | 💳 4441 1111 2924 0184
