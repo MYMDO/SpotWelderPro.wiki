@@ -1,9 +1,7 @@
 🇺🇦 Welcome to the Spot Welder Pro wiki!
 
-
+The I2C OLED Display "Main Screen":
 ```
-I2C OLED Display "Main Screen":
-
                       [Welds]
                _____________________
 [Auto|Manual]  |Auto   123W   5.31V|  [V.Batt]
