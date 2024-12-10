@@ -1,6 +1,6 @@
 🇺🇦 Welcome to the Spot Welder Pro wiki!
 
-The I2C OLED Display "Main Screen":
+The "Main Screen" on OLED I2C Display:
 ```
                       [Welds]
                _____________________
