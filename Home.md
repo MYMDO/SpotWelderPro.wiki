@@ -2,7 +2,8 @@
 
 
 ```
-I2C OLED Display:
+I2C OLED Display "Main Screen":
+
                       [Welds]
                _____________________
 [Auto|Manual]  |Auto   123W   5.31V|  [V.Batt]
